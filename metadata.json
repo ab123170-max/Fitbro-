@@ -1,0 +1,6 @@
+{
+  "name": "FitPlanner AI",
+  "description": "Personal workout planner, calisthenics progression tracker, body analytics, and AI fitness coach with native Android Kotlin Jetpack Compose source export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

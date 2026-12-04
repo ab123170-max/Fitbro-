@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FitPlanner AI</string>
+    <string name="reminder_channel_name">Fitness &amp; Recovery Reminders</string>
+    <string name="reminder_channel_desc">Scheduled notifications for workouts, hydration, stretching, walking, sleep, and recovery.</string>
+</resources>
